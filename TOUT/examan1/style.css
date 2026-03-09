@@ -1,0 +1,77 @@
+
+.container{
+    background-color: rgb(5, 2, 41);
+    margin:100px auto;
+    height: 600px;
+    width: 350px;
+    position: relative;
+}
+.item{
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 45%;
+    left: 50%;
+    display: block;
+}
+.item .photo{
+    height: 400px;  
+}
+.heart img{
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    top: 5px;
+    right: 0;
+}
+.btn{
+    position: absolute;
+    left: 0;
+    bottom: 15px;
+   
+}
+.white{
+    height: 30px;
+    background-color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 12px;
+}
+.red{
+    height: 30px;
+    background-color: red;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-color: red;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 12px;
+    color: white;
+}
+.text{
+    margin-left: 25px;
+}
+.text h3{
+    position: absolute;
+    bottom: 70px;
+    color: white;
+}
+.text p{
+    position: absolute;
+    color :white;
+    bottom: 55px;
+}
+.price{
+    margin-left: 25px;
+}
+
+.price h3{
+    position: absolute;
+    bottom: 25px;
+    color: white;
+}
+.price p{
+    position: absolute;
+    bottom: 15px;
+    color: white;
+}

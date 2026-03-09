@@ -1,0 +1,96 @@
+body{
+    background-color: rgb(134, 216, 227);
+}
+.container{
+    margin: 0 auto;
+    background-color: white;
+    height: 600px;
+    width: 400px;
+    margin-top: 50px;
+    border-radius: 15px;
+    box-shadow: 20px 20px 50px 15px gray;
+}
+img{
+    display: block;
+    border-radius: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    height: 50px;
+    width: 50px;
+   padding-top: 50px;
+}
+.logo{
+    text-align: center;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+input{
+    width: 300px;
+    height: 30px;
+    border-radius: 15px;
+    background-color: white;
+    cursor: pointer;
+}
+input:hover{
+    background-color: rgb(227, 242, 237);
+}
+a{
+    float: right;
+    margin-top: 10px;
+    margin-right: 10px;
+    color: black;
+}
+.btn{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.btn1{
+    width: 300px;
+    height: 40px;
+    background-color: black;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+.btn1:hover{
+    background-color: rgb(25, 23, 23);
+}
+
+::placeholder{
+    padding-left : 10px;
+}
+p{
+    color: gray;
+}
+.btn2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.gg{
+    margin-left: 20px;
+}
+.app{
+    margin-right: 20px;
+  
+}
+.btn2 button{
+    width: 100px;
+    background-color: white;
+    border-color:white ;
+    border-radius: 8px;
+   
+}
+.btn2 img{
+    padding-top: 0;
+    height: 50px;
+}
+
